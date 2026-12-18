@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Page</title>
+
+<!-- Google Sans Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Google Sans", sans-serif;
+}
+
+.login-container {
+    width: 256px;
+    height: 452px;
+    background: #fff;
+    padding: 30px 28px;
+    position: relative;
+    text-align: center;
+}
+
+h2 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 26px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 14px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 8px;
+    color: #777;
+    margin-bottom: 7px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 9px;
+}
+
+.input-box i {
+    color: #aaa;
+    font-size: 11px;
+    margin: 0 8px 0 5px;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: "Google Sans", sans-serif;
+    font-size: 10px;
+    color: #333;
+    background: transparent;
+}
+
+.input-box input::placeholder {
+    color: #aaa;
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    font-size: 8px;
+    color: #777;
+    text-decoration: none;
+    margin-top: -9px;
+    margin-bottom: 19px;
+}
+
+.login-btn {
+    width: 100%;
+    height: 27px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(to right, #20d2c9, #e000e8);
+    color: white;
+    font-family: "Google Sans", sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.signup-text {
+    font-size: 8px;
+    color: #777;
+    margin-top: 27px;
+    margin-bottom: 13px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.social {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.facebook {
+    background: #3b5998;
+}
+
+.twitter {
+    background: #1da1f2;
+}
+
+.google {
+    background: #db4437;
+}
+
+.bottom-signup {
+    position: absolute;
+    bottom: 27px;
+    left: 0;
+    width: 100%;
+}
+
+.bottom-signup p {
+    font-size: 8px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.bottom-signup a {
+    font-size: 8px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@media (max-width: 300px) {
+    .login-container {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <h2>Login</h2>
+
+    <form onsubmit="login(event)">
+
+        <div class="input-group">
+            <label>Username</label>
+            <div class="input-box">
+                <i class="fa fa-user-o"></i>
+                <input type="text" placeholder="Type your username" required>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Type your password" required>
+            </div>
+        </div>
+
+        <a href="#" class="forgot">Forgot password?</a>
+
+        <button type="submit" class="login-btn">
+            LOGIN
+        </button>
+
+    </form>
+
+    <p class="signup-text">Or Sign Up Using</p>
+
+    <div class="social-icons">
+
+        <a href="#" class="social facebook">
+            <i class="fa fa-facebook"></i>
+        </a>
+
+        <a href="#" class="social twitter">
+            <i class="fa fa-twitter"></i>
+        </a>
+
+        <a href="#" class="social google">
+            <i class="fa fa-google"></i>
+        </a>
+
+    </div>
+
+    <div class="bottom-signup">
+        <p>Or Sign Up Using</p>
+        <a href="#">SIGN UP</a>
+    </div>
+
+</div>
+
+<script>
+function login(event) {
+    event.preventDefault();
+    alert("Login button clicked!");
+}
+</script>
+
+</body>
+</html>
